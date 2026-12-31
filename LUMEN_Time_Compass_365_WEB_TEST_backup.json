@@ -1,0 +1,7427 @@
+{
+  "format": "LUMEN-Time-Compass-TEST",
+  "version": 2,
+  "year": 2027,
+  "months": {
+    "1": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uybi-1",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 01-01"
+          },
+          {
+            "id": "myc4uybj-2",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uybj-63",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 01-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uybj-3",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 01-02"
+          },
+          {
+            "id": "myc4uybj-4",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uybj-5",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 01-03"
+          },
+          {
+            "id": "myc4uybj-6",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uybj-7",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 01-04"
+          },
+          {
+            "id": "myc4uybj-8",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uybj-9",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 01-05"
+          },
+          {
+            "id": "myc4uybj-10",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uybj-11",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 01-06"
+          },
+          {
+            "id": "myc4uybj-12",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uybj-13",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 01-07"
+          },
+          {
+            "id": "myc4uybj-14",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uybj-15",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 01-08"
+          },
+          {
+            "id": "myc4uybj-16",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uybj-17",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 01-09"
+          },
+          {
+            "id": "myc4uybj-18",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uybj-19",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 01-10"
+          },
+          {
+            "id": "myc4uybj-20",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uybj-21",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 01-11"
+          },
+          {
+            "id": "myc4uybj-22",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uybj-23",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 01-12"
+          },
+          {
+            "id": "myc4uybj-24",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uybj-25",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 01-13"
+          },
+          {
+            "id": "myc4uybj-26",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uybj-27",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 01-14"
+          },
+          {
+            "id": "myc4uybj-28",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uybj-29",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 01-15"
+          },
+          {
+            "id": "myc4uybj-30",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uybj-31",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 01-16"
+          },
+          {
+            "id": "myc4uybj-32",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uybj-33",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 01-17"
+          },
+          {
+            "id": "myc4uybj-34",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uybj-35",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 01-18"
+          },
+          {
+            "id": "myc4uybj-36",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uybj-37",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 01-19"
+          },
+          {
+            "id": "myc4uybj-38",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uybj-39",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 01-20"
+          },
+          {
+            "id": "myc4uybj-40",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uybj-41",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 01-21"
+          },
+          {
+            "id": "myc4uybj-42",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uybj-43",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 01-22"
+          },
+          {
+            "id": "myc4uybj-44",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uybj-45",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 01-23"
+          },
+          {
+            "id": "myc4uybj-46",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uybj-47",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 01-24"
+          },
+          {
+            "id": "myc4uybj-48",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uybj-49",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 01-25"
+          },
+          {
+            "id": "myc4uybj-50",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uybj-51",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 01-26"
+          },
+          {
+            "id": "myc4uybj-52",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uybj-53",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 01-27"
+          },
+          {
+            "id": "myc4uybj-54",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uybj-55",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 01-28"
+          },
+          {
+            "id": "myc4uybj-56",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uybj-57",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 01-29"
+          },
+          {
+            "id": "myc4uybj-58",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uybj-59",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 01-30"
+          },
+          {
+            "id": "myc4uybj-60",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-30"
+      },
+      "31": {
+        "blocks": [
+          {
+            "id": "myc4uybj-61",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 01-31"
+          },
+          {
+            "id": "myc4uybj-62",
+            "cat": "work",
+            "start": 900,
+            "dur": 75,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 01-31"
+      }
+    },
+    "2": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uybv-64",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 02-01"
+          },
+          {
+            "id": "myc4uybv-65",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uybv-120",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 02-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uybv-66",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 02-02"
+          },
+          {
+            "id": "myc4uybv-67",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uybv-68",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 02-03"
+          },
+          {
+            "id": "myc4uybv-69",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uybv-70",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 02-04"
+          },
+          {
+            "id": "myc4uybv-71",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uybv-72",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 02-05"
+          },
+          {
+            "id": "myc4uybv-73",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uybv-74",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 02-06"
+          },
+          {
+            "id": "myc4uybv-75",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uybv-76",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 02-07"
+          },
+          {
+            "id": "myc4uybv-77",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uybv-78",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 02-08"
+          },
+          {
+            "id": "myc4uybv-79",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uybv-80",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 02-09"
+          },
+          {
+            "id": "myc4uybv-81",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uybv-82",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 02-10"
+          },
+          {
+            "id": "myc4uybv-83",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uybv-84",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 02-11"
+          },
+          {
+            "id": "myc4uybv-85",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uybv-86",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 02-12"
+          },
+          {
+            "id": "myc4uybv-87",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uybv-88",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 02-13"
+          },
+          {
+            "id": "myc4uybv-89",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uybv-90",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 02-14"
+          },
+          {
+            "id": "myc4uybv-91",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uybv-92",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 02-15"
+          },
+          {
+            "id": "myc4uybv-93",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uybv-94",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 02-16"
+          },
+          {
+            "id": "myc4uybv-95",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uybv-96",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 02-17"
+          },
+          {
+            "id": "myc4uybv-97",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uybv-98",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 02-18"
+          },
+          {
+            "id": "myc4uybv-99",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uybv-100",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 02-19"
+          },
+          {
+            "id": "myc4uybv-101",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uybv-102",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 02-20"
+          },
+          {
+            "id": "myc4uybv-103",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uybv-104",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 02-21"
+          },
+          {
+            "id": "myc4uybv-105",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uybv-106",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 02-22"
+          },
+          {
+            "id": "myc4uybv-107",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uybv-108",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 02-23"
+          },
+          {
+            "id": "myc4uybv-109",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uybv-110",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 02-24"
+          },
+          {
+            "id": "myc4uybv-111",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uybv-112",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 02-25"
+          },
+          {
+            "id": "myc4uybv-113",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uybv-114",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 02-26"
+          },
+          {
+            "id": "myc4uybv-115",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uybv-116",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 02-27"
+          },
+          {
+            "id": "myc4uybv-117",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uybv-118",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 02-28"
+          },
+          {
+            "id": "myc4uybv-119",
+            "cat": "work",
+            "start": 900,
+            "dur": 90,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 02-28"
+      }
+    },
+    "3": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-121",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 03-01"
+          },
+          {
+            "id": "myc4uyc4-122",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uyc4-183",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 03-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-123",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 03-02"
+          },
+          {
+            "id": "myc4uyc4-124",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-125",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 03-03"
+          },
+          {
+            "id": "myc4uyc4-126",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-127",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 03-04"
+          },
+          {
+            "id": "myc4uyc4-128",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-129",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 03-05"
+          },
+          {
+            "id": "myc4uyc4-130",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-131",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 03-06"
+          },
+          {
+            "id": "myc4uyc4-132",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-133",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 03-07"
+          },
+          {
+            "id": "myc4uyc4-134",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-135",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 03-08"
+          },
+          {
+            "id": "myc4uyc4-136",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-137",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 03-09"
+          },
+          {
+            "id": "myc4uyc4-138",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-139",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 03-10"
+          },
+          {
+            "id": "myc4uyc4-140",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-141",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 03-11"
+          },
+          {
+            "id": "myc4uyc4-142",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-143",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 03-12"
+          },
+          {
+            "id": "myc4uyc4-144",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-145",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 03-13"
+          },
+          {
+            "id": "myc4uyc4-146",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-147",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 03-14"
+          },
+          {
+            "id": "myc4uyc4-148",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-149",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 03-15"
+          },
+          {
+            "id": "myc4uyc4-150",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-151",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 03-16"
+          },
+          {
+            "id": "myc4uyc4-152",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-153",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 03-17"
+          },
+          {
+            "id": "myc4uyc4-154",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-155",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 03-18"
+          },
+          {
+            "id": "myc4uyc4-156",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-157",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 03-19"
+          },
+          {
+            "id": "myc4uyc4-158",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-159",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 03-20"
+          },
+          {
+            "id": "myc4uyc4-160",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-161",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 03-21"
+          },
+          {
+            "id": "myc4uyc4-162",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-163",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 03-22"
+          },
+          {
+            "id": "myc4uyc4-164",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-165",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 03-23"
+          },
+          {
+            "id": "myc4uyc4-166",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-167",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 03-24"
+          },
+          {
+            "id": "myc4uyc4-168",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-169",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 03-25"
+          },
+          {
+            "id": "myc4uyc4-170",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-171",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 03-26"
+          },
+          {
+            "id": "myc4uyc4-172",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-173",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 03-27"
+          },
+          {
+            "id": "myc4uyc4-174",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-175",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 03-28"
+          },
+          {
+            "id": "myc4uyc4-176",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-177",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 03-29"
+          },
+          {
+            "id": "myc4uyc4-178",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-179",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 03-30"
+          },
+          {
+            "id": "myc4uyc4-180",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-30"
+      },
+      "31": {
+        "blocks": [
+          {
+            "id": "myc4uyc4-181",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 03-31"
+          },
+          {
+            "id": "myc4uyc4-182",
+            "cat": "work",
+            "start": 900,
+            "dur": 105,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 03-31"
+      }
+    },
+    "4": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uycc-184",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 04-01"
+          },
+          {
+            "id": "myc4uycc-185",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uycc-244",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 04-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uycc-186",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 04-02"
+          },
+          {
+            "id": "myc4uycc-187",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uycc-188",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 04-03"
+          },
+          {
+            "id": "myc4uycc-189",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uycc-190",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 04-04"
+          },
+          {
+            "id": "myc4uycc-191",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uycc-192",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 04-05"
+          },
+          {
+            "id": "myc4uycc-193",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uycc-194",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 04-06"
+          },
+          {
+            "id": "myc4uycc-195",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uycc-196",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 04-07"
+          },
+          {
+            "id": "myc4uycc-197",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uycc-198",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 04-08"
+          },
+          {
+            "id": "myc4uycc-199",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uycc-200",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 04-09"
+          },
+          {
+            "id": "myc4uycc-201",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uycc-202",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 04-10"
+          },
+          {
+            "id": "myc4uycc-203",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uycc-204",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 04-11"
+          },
+          {
+            "id": "myc4uycc-205",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uycc-206",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 04-12"
+          },
+          {
+            "id": "myc4uycc-207",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uycc-208",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 04-13"
+          },
+          {
+            "id": "myc4uycc-209",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uycc-210",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 04-14"
+          },
+          {
+            "id": "myc4uycc-211",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uycc-212",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 04-15"
+          },
+          {
+            "id": "myc4uycc-213",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uycc-214",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 04-16"
+          },
+          {
+            "id": "myc4uycc-215",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uycc-216",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 04-17"
+          },
+          {
+            "id": "myc4uycc-217",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uycc-218",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 04-18"
+          },
+          {
+            "id": "myc4uycc-219",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uycc-220",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 04-19"
+          },
+          {
+            "id": "myc4uycc-221",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uycc-222",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 04-20"
+          },
+          {
+            "id": "myc4uycc-223",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uycc-224",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 04-21"
+          },
+          {
+            "id": "myc4uycc-225",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uycc-226",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 04-22"
+          },
+          {
+            "id": "myc4uycc-227",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uycc-228",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 04-23"
+          },
+          {
+            "id": "myc4uycc-229",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uycc-230",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 04-24"
+          },
+          {
+            "id": "myc4uycc-231",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uycc-232",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 04-25"
+          },
+          {
+            "id": "myc4uycc-233",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uycc-234",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 04-26"
+          },
+          {
+            "id": "myc4uycc-235",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uycc-236",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 04-27"
+          },
+          {
+            "id": "myc4uycc-237",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uycc-238",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 04-28"
+          },
+          {
+            "id": "myc4uycc-239",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uycc-240",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 04-29"
+          },
+          {
+            "id": "myc4uycc-241",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uycc-242",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 04-30"
+          },
+          {
+            "id": "myc4uycc-243",
+            "cat": "work",
+            "start": 900,
+            "dur": 120,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 04-30"
+      }
+    },
+    "5": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uycf-245",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 05-01"
+          },
+          {
+            "id": "myc4uycf-246",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uycf-307",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 05-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uycf-247",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 05-02"
+          },
+          {
+            "id": "myc4uycf-248",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uycf-249",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 05-03"
+          },
+          {
+            "id": "myc4uycf-250",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uycf-251",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 05-04"
+          },
+          {
+            "id": "myc4uycf-252",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uycf-253",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 05-05"
+          },
+          {
+            "id": "myc4uycf-254",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uycf-255",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 05-06"
+          },
+          {
+            "id": "myc4uycf-256",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uycf-257",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 05-07"
+          },
+          {
+            "id": "myc4uycf-258",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uycf-259",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 05-08"
+          },
+          {
+            "id": "myc4uycf-260",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uycf-261",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 05-09"
+          },
+          {
+            "id": "myc4uycf-262",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uycf-263",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 05-10"
+          },
+          {
+            "id": "myc4uycf-264",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uycf-265",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 05-11"
+          },
+          {
+            "id": "myc4uycf-266",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uycf-267",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 05-12"
+          },
+          {
+            "id": "myc4uycf-268",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uycf-269",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 05-13"
+          },
+          {
+            "id": "myc4uycf-270",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uycf-271",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 05-14"
+          },
+          {
+            "id": "myc4uycf-272",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uycf-273",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 05-15"
+          },
+          {
+            "id": "myc4uycf-274",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uycf-275",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 05-16"
+          },
+          {
+            "id": "myc4uycf-276",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uycf-277",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 05-17"
+          },
+          {
+            "id": "myc4uycf-278",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uycf-279",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 05-18"
+          },
+          {
+            "id": "myc4uycf-280",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uycf-281",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 05-19"
+          },
+          {
+            "id": "myc4uycf-282",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uycf-283",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 05-20"
+          },
+          {
+            "id": "myc4uycf-284",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uycf-285",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 05-21"
+          },
+          {
+            "id": "myc4uycf-286",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uycf-287",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 05-22"
+          },
+          {
+            "id": "myc4uycf-288",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uycf-289",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 05-23"
+          },
+          {
+            "id": "myc4uycf-290",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uycf-291",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 05-24"
+          },
+          {
+            "id": "myc4uycf-292",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uycf-293",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 05-25"
+          },
+          {
+            "id": "myc4uycf-294",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uycf-295",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 05-26"
+          },
+          {
+            "id": "myc4uycf-296",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uycf-297",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 05-27"
+          },
+          {
+            "id": "myc4uycf-298",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uycf-299",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 05-28"
+          },
+          {
+            "id": "myc4uycf-300",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uycf-301",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 05-29"
+          },
+          {
+            "id": "myc4uycf-302",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uycf-303",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 05-30"
+          },
+          {
+            "id": "myc4uycf-304",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-30"
+      },
+      "31": {
+        "blocks": [
+          {
+            "id": "myc4uycf-305",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 05-31"
+          },
+          {
+            "id": "myc4uycf-306",
+            "cat": "work",
+            "start": 900,
+            "dur": 135,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 05-31"
+      }
+    },
+    "6": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uycj-308",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 06-01"
+          },
+          {
+            "id": "myc4uycj-309",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uycj-368",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 06-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uycj-310",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 06-02"
+          },
+          {
+            "id": "myc4uycj-311",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uycj-312",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 06-03"
+          },
+          {
+            "id": "myc4uycj-313",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uycj-314",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 06-04"
+          },
+          {
+            "id": "myc4uycj-315",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uycj-316",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 06-05"
+          },
+          {
+            "id": "myc4uycj-317",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uycj-318",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 06-06"
+          },
+          {
+            "id": "myc4uycj-319",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uycj-320",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 06-07"
+          },
+          {
+            "id": "myc4uycj-321",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uycj-322",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 06-08"
+          },
+          {
+            "id": "myc4uycj-323",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uycj-324",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 06-09"
+          },
+          {
+            "id": "myc4uycj-325",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uycj-326",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 06-10"
+          },
+          {
+            "id": "myc4uycj-327",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uycj-328",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 06-11"
+          },
+          {
+            "id": "myc4uycj-329",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uycj-330",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 06-12"
+          },
+          {
+            "id": "myc4uycj-331",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uycj-332",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 06-13"
+          },
+          {
+            "id": "myc4uycj-333",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uycj-334",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 06-14"
+          },
+          {
+            "id": "myc4uycj-335",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uycj-336",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 06-15"
+          },
+          {
+            "id": "myc4uycj-337",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uycj-338",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 06-16"
+          },
+          {
+            "id": "myc4uycj-339",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uycj-340",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 06-17"
+          },
+          {
+            "id": "myc4uycj-341",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uycj-342",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 06-18"
+          },
+          {
+            "id": "myc4uycj-343",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uycj-344",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 06-19"
+          },
+          {
+            "id": "myc4uycj-345",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uycj-346",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 06-20"
+          },
+          {
+            "id": "myc4uycj-347",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uycj-348",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 06-21"
+          },
+          {
+            "id": "myc4uycj-349",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uycj-350",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 06-22"
+          },
+          {
+            "id": "myc4uycj-351",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uycj-352",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 06-23"
+          },
+          {
+            "id": "myc4uycj-353",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uycj-354",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 06-24"
+          },
+          {
+            "id": "myc4uycj-355",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uycj-356",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 06-25"
+          },
+          {
+            "id": "myc4uycj-357",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uycj-358",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 06-26"
+          },
+          {
+            "id": "myc4uycj-359",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uycj-360",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 06-27"
+          },
+          {
+            "id": "myc4uycj-361",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uycj-362",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 06-28"
+          },
+          {
+            "id": "myc4uycj-363",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uycj-364",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 06-29"
+          },
+          {
+            "id": "myc4uycj-365",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uycj-366",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 06-30"
+          },
+          {
+            "id": "myc4uycj-367",
+            "cat": "work",
+            "start": 900,
+            "dur": 150,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 06-30"
+      }
+    },
+    "7": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uycn-369",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 07-01"
+          },
+          {
+            "id": "myc4uycn-370",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uycn-431",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 07-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uycn-371",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 07-02"
+          },
+          {
+            "id": "myc4uycn-372",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uycn-373",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 07-03"
+          },
+          {
+            "id": "myc4uycn-374",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uycn-375",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 07-04"
+          },
+          {
+            "id": "myc4uycn-376",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uycn-377",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 07-05"
+          },
+          {
+            "id": "myc4uycn-378",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uycn-379",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 07-06"
+          },
+          {
+            "id": "myc4uycn-380",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uycn-381",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 07-07"
+          },
+          {
+            "id": "myc4uycn-382",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uycn-383",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 07-08"
+          },
+          {
+            "id": "myc4uycn-384",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uycn-385",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 07-09"
+          },
+          {
+            "id": "myc4uycn-386",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uycn-387",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 07-10"
+          },
+          {
+            "id": "myc4uycn-388",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uycn-389",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 07-11"
+          },
+          {
+            "id": "myc4uycn-390",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uycn-391",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 07-12"
+          },
+          {
+            "id": "myc4uycn-392",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uycn-393",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 07-13"
+          },
+          {
+            "id": "myc4uycn-394",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uycn-395",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 07-14"
+          },
+          {
+            "id": "myc4uycn-396",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uycn-397",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 07-15"
+          },
+          {
+            "id": "myc4uycn-398",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uycn-399",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 07-16"
+          },
+          {
+            "id": "myc4uycn-400",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uycn-401",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 07-17"
+          },
+          {
+            "id": "myc4uycn-402",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uycn-403",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 07-18"
+          },
+          {
+            "id": "myc4uycn-404",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uycn-405",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 07-19"
+          },
+          {
+            "id": "myc4uycn-406",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uycn-407",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 07-20"
+          },
+          {
+            "id": "myc4uycn-408",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uycn-409",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 07-21"
+          },
+          {
+            "id": "myc4uycn-410",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uycn-411",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 07-22"
+          },
+          {
+            "id": "myc4uycn-412",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uycn-413",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 07-23"
+          },
+          {
+            "id": "myc4uycn-414",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uycn-415",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 07-24"
+          },
+          {
+            "id": "myc4uycn-416",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uycn-417",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 07-25"
+          },
+          {
+            "id": "myc4uycn-418",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uycn-419",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 07-26"
+          },
+          {
+            "id": "myc4uycn-420",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uycn-421",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 07-27"
+          },
+          {
+            "id": "myc4uycn-422",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uycn-423",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 07-28"
+          },
+          {
+            "id": "myc4uycn-424",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uycn-425",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 07-29"
+          },
+          {
+            "id": "myc4uycn-426",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uycn-427",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 07-30"
+          },
+          {
+            "id": "myc4uycn-428",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-30"
+      },
+      "31": {
+        "blocks": [
+          {
+            "id": "myc4uycn-429",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 07-31"
+          },
+          {
+            "id": "myc4uycn-430",
+            "cat": "work",
+            "start": 900,
+            "dur": 165,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 07-31"
+      }
+    },
+    "8": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uycr-432",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 08-01"
+          },
+          {
+            "id": "myc4uycr-433",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uycr-494",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 08-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uycr-434",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 08-02"
+          },
+          {
+            "id": "myc4uycr-435",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uycr-436",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 08-03"
+          },
+          {
+            "id": "myc4uycr-437",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uycr-438",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 08-04"
+          },
+          {
+            "id": "myc4uycr-439",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uycr-440",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 08-05"
+          },
+          {
+            "id": "myc4uycr-441",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uycr-442",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 08-06"
+          },
+          {
+            "id": "myc4uycr-443",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uycr-444",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 08-07"
+          },
+          {
+            "id": "myc4uycr-445",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uycr-446",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 08-08"
+          },
+          {
+            "id": "myc4uycr-447",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uycr-448",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 08-09"
+          },
+          {
+            "id": "myc4uycr-449",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uycr-450",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 08-10"
+          },
+          {
+            "id": "myc4uycr-451",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uycr-452",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 08-11"
+          },
+          {
+            "id": "myc4uycr-453",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uycr-454",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 08-12"
+          },
+          {
+            "id": "myc4uycr-455",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uycr-456",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 08-13"
+          },
+          {
+            "id": "myc4uycr-457",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uycr-458",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 08-14"
+          },
+          {
+            "id": "myc4uycr-459",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uycr-460",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 08-15"
+          },
+          {
+            "id": "myc4uycr-461",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uycr-462",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 08-16"
+          },
+          {
+            "id": "myc4uycr-463",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uycr-464",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 08-17"
+          },
+          {
+            "id": "myc4uycr-465",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uycr-466",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 08-18"
+          },
+          {
+            "id": "myc4uycr-467",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uycr-468",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 08-19"
+          },
+          {
+            "id": "myc4uycr-469",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uycr-470",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 08-20"
+          },
+          {
+            "id": "myc4uycr-471",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uycr-472",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 08-21"
+          },
+          {
+            "id": "myc4uycr-473",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uycr-474",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 08-22"
+          },
+          {
+            "id": "myc4uycr-475",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uycr-476",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 08-23"
+          },
+          {
+            "id": "myc4uycr-477",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uycr-478",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 08-24"
+          },
+          {
+            "id": "myc4uycr-479",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uycr-480",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 08-25"
+          },
+          {
+            "id": "myc4uycr-481",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uycr-482",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 08-26"
+          },
+          {
+            "id": "myc4uycr-483",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uycr-484",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 08-27"
+          },
+          {
+            "id": "myc4uycr-485",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uycr-486",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 08-28"
+          },
+          {
+            "id": "myc4uycr-487",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uycr-488",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 08-29"
+          },
+          {
+            "id": "myc4uycr-489",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uycr-490",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 08-30"
+          },
+          {
+            "id": "myc4uycr-491",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-30"
+      },
+      "31": {
+        "blocks": [
+          {
+            "id": "myc4uycr-492",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 08-31"
+          },
+          {
+            "id": "myc4uycr-493",
+            "cat": "work",
+            "start": 900,
+            "dur": 180,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 08-31"
+      }
+    },
+    "9": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uycx-495",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 09-01"
+          },
+          {
+            "id": "myc4uycy-496",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uycy-555",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 09-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uycy-497",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 09-02"
+          },
+          {
+            "id": "myc4uycy-498",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uycy-499",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 09-03"
+          },
+          {
+            "id": "myc4uycy-500",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uycy-501",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 09-04"
+          },
+          {
+            "id": "myc4uycy-502",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uycy-503",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 09-05"
+          },
+          {
+            "id": "myc4uycy-504",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uycy-505",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 09-06"
+          },
+          {
+            "id": "myc4uycy-506",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uycy-507",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 09-07"
+          },
+          {
+            "id": "myc4uycy-508",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uycy-509",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 09-08"
+          },
+          {
+            "id": "myc4uycy-510",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uycy-511",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 09-09"
+          },
+          {
+            "id": "myc4uycy-512",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uycy-513",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 09-10"
+          },
+          {
+            "id": "myc4uycy-514",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uycy-515",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 09-11"
+          },
+          {
+            "id": "myc4uycy-516",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uycy-517",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 09-12"
+          },
+          {
+            "id": "myc4uycy-518",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uycy-519",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 09-13"
+          },
+          {
+            "id": "myc4uycy-520",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uycy-521",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 09-14"
+          },
+          {
+            "id": "myc4uycy-522",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uycy-523",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 09-15"
+          },
+          {
+            "id": "myc4uycy-524",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uycy-525",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 09-16"
+          },
+          {
+            "id": "myc4uycy-526",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uycy-527",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 09-17"
+          },
+          {
+            "id": "myc4uycy-528",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uycy-529",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 09-18"
+          },
+          {
+            "id": "myc4uycy-530",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uycy-531",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 09-19"
+          },
+          {
+            "id": "myc4uycy-532",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uycy-533",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 09-20"
+          },
+          {
+            "id": "myc4uycy-534",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uycy-535",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 09-21"
+          },
+          {
+            "id": "myc4uycy-536",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uycy-537",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 09-22"
+          },
+          {
+            "id": "myc4uycy-538",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uycy-539",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 09-23"
+          },
+          {
+            "id": "myc4uycy-540",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uycy-541",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 09-24"
+          },
+          {
+            "id": "myc4uycy-542",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uycy-543",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 09-25"
+          },
+          {
+            "id": "myc4uycy-544",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uycy-545",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 09-26"
+          },
+          {
+            "id": "myc4uycy-546",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uycy-547",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 09-27"
+          },
+          {
+            "id": "myc4uycy-548",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uycy-549",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 09-28"
+          },
+          {
+            "id": "myc4uycy-550",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uycy-551",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 09-29"
+          },
+          {
+            "id": "myc4uycy-552",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uycy-553",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 09-30"
+          },
+          {
+            "id": "myc4uycy-554",
+            "cat": "work",
+            "start": 900,
+            "dur": 195,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 09-30"
+      }
+    },
+    "10": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-556",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 10-01"
+          },
+          {
+            "id": "myc4uyd2-557",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uyd2-618",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 10-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-558",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 10-02"
+          },
+          {
+            "id": "myc4uyd2-559",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-560",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 10-03"
+          },
+          {
+            "id": "myc4uyd2-561",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-562",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 10-04"
+          },
+          {
+            "id": "myc4uyd2-563",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-564",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 10-05"
+          },
+          {
+            "id": "myc4uyd2-565",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-566",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 10-06"
+          },
+          {
+            "id": "myc4uyd2-567",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-568",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 10-07"
+          },
+          {
+            "id": "myc4uyd2-569",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-570",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 10-08"
+          },
+          {
+            "id": "myc4uyd2-571",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-572",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 10-09"
+          },
+          {
+            "id": "myc4uyd2-573",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-574",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 10-10"
+          },
+          {
+            "id": "myc4uyd2-575",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-576",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 10-11"
+          },
+          {
+            "id": "myc4uyd2-577",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-578",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 10-12"
+          },
+          {
+            "id": "myc4uyd2-579",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-580",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 10-13"
+          },
+          {
+            "id": "myc4uyd2-581",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-582",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 10-14"
+          },
+          {
+            "id": "myc4uyd2-583",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-584",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 10-15"
+          },
+          {
+            "id": "myc4uyd2-585",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-586",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 10-16"
+          },
+          {
+            "id": "myc4uyd2-587",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-588",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 10-17"
+          },
+          {
+            "id": "myc4uyd2-589",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-590",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 10-18"
+          },
+          {
+            "id": "myc4uyd2-591",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-592",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 10-19"
+          },
+          {
+            "id": "myc4uyd2-593",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-594",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 10-20"
+          },
+          {
+            "id": "myc4uyd2-595",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-596",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 10-21"
+          },
+          {
+            "id": "myc4uyd2-597",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-598",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 10-22"
+          },
+          {
+            "id": "myc4uyd2-599",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-600",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 10-23"
+          },
+          {
+            "id": "myc4uyd2-601",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-602",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 10-24"
+          },
+          {
+            "id": "myc4uyd2-603",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-604",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 10-25"
+          },
+          {
+            "id": "myc4uyd2-605",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-606",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 10-26"
+          },
+          {
+            "id": "myc4uyd2-607",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-608",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 10-27"
+          },
+          {
+            "id": "myc4uyd2-609",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-610",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 10-28"
+          },
+          {
+            "id": "myc4uyd2-611",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-612",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 10-29"
+          },
+          {
+            "id": "myc4uyd2-613",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-614",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 10-30"
+          },
+          {
+            "id": "myc4uyd2-615",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-30"
+      },
+      "31": {
+        "blocks": [
+          {
+            "id": "myc4uyd2-616",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 10-31"
+          },
+          {
+            "id": "myc4uyd2-617",
+            "cat": "work",
+            "start": 900,
+            "dur": 210,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 10-31"
+      }
+    },
+    "11": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-619",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 11-01"
+          },
+          {
+            "id": "myc4uyd8-620",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uyd8-679",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 11-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-621",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 11-02"
+          },
+          {
+            "id": "myc4uyd8-622",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-623",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 11-03"
+          },
+          {
+            "id": "myc4uyd8-624",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-625",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 11-04"
+          },
+          {
+            "id": "myc4uyd8-626",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-627",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 11-05"
+          },
+          {
+            "id": "myc4uyd8-628",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-629",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 11-06"
+          },
+          {
+            "id": "myc4uyd8-630",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-631",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 11-07"
+          },
+          {
+            "id": "myc4uyd8-632",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-633",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 11-08"
+          },
+          {
+            "id": "myc4uyd8-634",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-635",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 11-09"
+          },
+          {
+            "id": "myc4uyd8-636",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-637",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 11-10"
+          },
+          {
+            "id": "myc4uyd8-638",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-639",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 11-11"
+          },
+          {
+            "id": "myc4uyd8-640",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-641",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 11-12"
+          },
+          {
+            "id": "myc4uyd8-642",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-643",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 11-13"
+          },
+          {
+            "id": "myc4uyd8-644",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-645",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 11-14"
+          },
+          {
+            "id": "myc4uyd8-646",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-647",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 11-15"
+          },
+          {
+            "id": "myc4uyd8-648",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-649",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 11-16"
+          },
+          {
+            "id": "myc4uyd8-650",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-651",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 11-17"
+          },
+          {
+            "id": "myc4uyd8-652",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-653",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 11-18"
+          },
+          {
+            "id": "myc4uyd8-654",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-655",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 11-19"
+          },
+          {
+            "id": "myc4uyd8-656",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-657",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 11-20"
+          },
+          {
+            "id": "myc4uyd8-658",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-659",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 11-21"
+          },
+          {
+            "id": "myc4uyd8-660",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-661",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 11-22"
+          },
+          {
+            "id": "myc4uyd8-662",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-663",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 11-23"
+          },
+          {
+            "id": "myc4uyd8-664",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-665",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 11-24"
+          },
+          {
+            "id": "myc4uyd8-666",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-667",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 11-25"
+          },
+          {
+            "id": "myc4uyd8-668",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-669",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 11-26"
+          },
+          {
+            "id": "myc4uyd8-670",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-671",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 11-27"
+          },
+          {
+            "id": "myc4uyd8-672",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-673",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 11-28"
+          },
+          {
+            "id": "myc4uyd8-674",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-675",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 11-29"
+          },
+          {
+            "id": "myc4uyd8-676",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uyd8-677",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 11-30"
+          },
+          {
+            "id": "myc4uyd8-678",
+            "cat": "work",
+            "start": 900,
+            "dur": 225,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 11-30"
+      }
+    },
+    "12": {
+      "1": {
+        "blocks": [
+          {
+            "id": "myc4uydb-680",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 12-01"
+          },
+          {
+            "id": "myc4uydb-681",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [
+          {
+            "id": "myc4uydb-742",
+            "cat": "art",
+            "start": 0,
+            "dur": 30,
+            "note": "TEST BACKLOG"
+          }
+        ],
+        "note": "TEST DAY 12-01"
+      },
+      "2": {
+        "blocks": [
+          {
+            "id": "myc4uydb-682",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 12-02"
+          },
+          {
+            "id": "myc4uydb-683",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-02"
+      },
+      "3": {
+        "blocks": [
+          {
+            "id": "myc4uydb-684",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 12-03"
+          },
+          {
+            "id": "myc4uydb-685",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-03"
+      },
+      "4": {
+        "blocks": [
+          {
+            "id": "myc4uydb-686",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 12-04"
+          },
+          {
+            "id": "myc4uydb-687",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-04"
+      },
+      "5": {
+        "blocks": [
+          {
+            "id": "myc4uydb-688",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 12-05"
+          },
+          {
+            "id": "myc4uydb-689",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-05"
+      },
+      "6": {
+        "blocks": [
+          {
+            "id": "myc4uydb-690",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 12-06"
+          },
+          {
+            "id": "myc4uydb-691",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-06"
+      },
+      "7": {
+        "blocks": [
+          {
+            "id": "myc4uydb-692",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 12-07"
+          },
+          {
+            "id": "myc4uydb-693",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-07"
+      },
+      "8": {
+        "blocks": [
+          {
+            "id": "myc4uydb-694",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 12-08"
+          },
+          {
+            "id": "myc4uydb-695",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-08"
+      },
+      "9": {
+        "blocks": [
+          {
+            "id": "myc4uydb-696",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 12-09"
+          },
+          {
+            "id": "myc4uydb-697",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-09"
+      },
+      "10": {
+        "blocks": [
+          {
+            "id": "myc4uydb-698",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 12-10"
+          },
+          {
+            "id": "myc4uydb-699",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-10"
+      },
+      "11": {
+        "blocks": [
+          {
+            "id": "myc4uydb-700",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 12-11"
+          },
+          {
+            "id": "myc4uydb-701",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-11"
+      },
+      "12": {
+        "blocks": [
+          {
+            "id": "myc4uydb-702",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 12-12"
+          },
+          {
+            "id": "myc4uydb-703",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-12"
+      },
+      "13": {
+        "blocks": [
+          {
+            "id": "myc4uydb-704",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 12-13"
+          },
+          {
+            "id": "myc4uydb-705",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-13"
+      },
+      "14": {
+        "blocks": [
+          {
+            "id": "myc4uydb-706",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 12-14"
+          },
+          {
+            "id": "myc4uydb-707",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-14"
+      },
+      "15": {
+        "blocks": [
+          {
+            "id": "myc4uydb-708",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 12-15"
+          },
+          {
+            "id": "myc4uydb-709",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-15"
+      },
+      "16": {
+        "blocks": [
+          {
+            "id": "myc4uydb-710",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 12-16"
+          },
+          {
+            "id": "myc4uydb-711",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-16"
+      },
+      "17": {
+        "blocks": [
+          {
+            "id": "myc4uydb-712",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 12-17"
+          },
+          {
+            "id": "myc4uydb-713",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-17"
+      },
+      "18": {
+        "blocks": [
+          {
+            "id": "myc4uydb-714",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 12-18"
+          },
+          {
+            "id": "myc4uydb-715",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-18"
+      },
+      "19": {
+        "blocks": [
+          {
+            "id": "myc4uydb-716",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 12-19"
+          },
+          {
+            "id": "myc4uydb-717",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-19"
+      },
+      "20": {
+        "blocks": [
+          {
+            "id": "myc4uydb-718",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 12-20"
+          },
+          {
+            "id": "myc4uydb-719",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-20"
+      },
+      "21": {
+        "blocks": [
+          {
+            "id": "myc4uydb-720",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 12-21"
+          },
+          {
+            "id": "myc4uydb-721",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-21"
+      },
+      "22": {
+        "blocks": [
+          {
+            "id": "myc4uydb-722",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 12-22"
+          },
+          {
+            "id": "myc4uydb-723",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-22"
+      },
+      "23": {
+        "blocks": [
+          {
+            "id": "myc4uydb-724",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 12-23"
+          },
+          {
+            "id": "myc4uydb-725",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-23"
+      },
+      "24": {
+        "blocks": [
+          {
+            "id": "myc4uydb-726",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 75,
+            "note": "SYNTHETIC 12-24"
+          },
+          {
+            "id": "myc4uydb-727",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-24"
+      },
+      "25": {
+        "blocks": [
+          {
+            "id": "myc4uydb-728",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 90,
+            "note": "SYNTHETIC 12-25"
+          },
+          {
+            "id": "myc4uydb-729",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-25"
+      },
+      "26": {
+        "blocks": [
+          {
+            "id": "myc4uydb-730",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 105,
+            "note": "SYNTHETIC 12-26"
+          },
+          {
+            "id": "myc4uydb-731",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-26"
+      },
+      "27": {
+        "blocks": [
+          {
+            "id": "myc4uydb-732",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 120,
+            "note": "SYNTHETIC 12-27"
+          },
+          {
+            "id": "myc4uydb-733",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-27"
+      },
+      "28": {
+        "blocks": [
+          {
+            "id": "myc4uydb-734",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 15,
+            "note": "SYNTHETIC 12-28"
+          },
+          {
+            "id": "myc4uydb-735",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-28"
+      },
+      "29": {
+        "blocks": [
+          {
+            "id": "myc4uydb-736",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 30,
+            "note": "SYNTHETIC 12-29"
+          },
+          {
+            "id": "myc4uydb-737",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-29"
+      },
+      "30": {
+        "blocks": [
+          {
+            "id": "myc4uydb-738",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 45,
+            "note": "SYNTHETIC 12-30"
+          },
+          {
+            "id": "myc4uydb-739",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-30"
+      },
+      "31": {
+        "blocks": [
+          {
+            "id": "myc4uydb-740",
+            "cat": "lumen",
+            "start": 480,
+            "dur": 60,
+            "note": "SYNTHETIC 12-31"
+          },
+          {
+            "id": "myc4uydb-741",
+            "cat": "work",
+            "start": 900,
+            "dur": 240,
+            "note": "TEST SHIFT"
+          }
+        ],
+        "backlog": [],
+        "note": "TEST DAY 12-31"
+      }
+    }
+  }
+}
